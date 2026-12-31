@@ -33,18 +33,17 @@
 
 ### 方式 2：用离线安装包 `.piplug` 安装
 
-1. 取得安装包（不是源码 zip）：
-   - 本机已有：`D:\AI-Plugins\io.github.lumihy.session-reorder-1.0.0.piplug`
-   - 或在市场详情页点 **「下载 .piplug」** 下载。
-2. 打开 PI-client 的 **「扩展」** 页 → 点 **「安装插件包」** → 选中这个 `.piplug` 文件。
+1. 取得安装包（不是源码 zip）：直接下载 **[io.github.lumihy.session-reorder-1.0.0.piplug](https://github.com/LumiHy/pi-session-reorder/releases/download/v1.0.0/io.github.lumihy.session-reorder-1.0.0.piplug)**（也在 [Releases 页](https://github.com/LumiHy/pi-session-reorder/releases/latest)），或在市场详情页点 **「下载 .piplug」**。
+2. 打开 PI-client 的 **「扩展」** 页 → 点 **「安装插件包」** → 选中刚下载的 `.piplug` 文件。
 3. 授权步骤同方式 1 的第 4 步。
 
-### 方式 3：加载本地插件（改代码 / 调试用）
+### 方式 3：从源码加载本地插件（改代码 / 调试用）
 
-1. 打开 **「扩展」** 页 → 点 **「加载本地插件」** → 选择文件夹 `D:\AI-Plugins\pi-session-reorder`。
-2. 之后改了代码，在「扩展」页点 **「重载插件」** 即可生效，无需重装。
+1. `git clone https://github.com/LumiHy/pi-session-reorder.git` 得到插件文件夹（已装 Git 的话也可以点仓库首页的 **Code → Download ZIP** 后解压）。
+2. 打开 **「扩展」** 页 → 点 **「加载本地插件」** → 选择解压/克隆出来的文件夹（内含 `manifest.json` 的那一层）。
+3. 之后改了代码，在「扩展」页点 **「重载插件」** 即可生效，无需重装。
 
-> `pi-session-reorder-1.0.0.zip` 是源码压缩包，**不能**直接当作安装包；安装请用 `.piplug`。
+> 源码压缩包（Download ZIP 得到的 zip）**不能**直接当作安装包；要离线安装请用 `.piplug`。
 
 ## 装好后怎么确认生效
 
