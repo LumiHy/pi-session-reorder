@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.lumihy.session-reorder",
+  "name": "对话拖拽排序",
+  "version": "1.0.0",
+  "description": "在侧栏按住会话拖动到任意位置即可调整对话的上下顺序；每个分组（项目、固定、独立）分别记忆自己的顺序，重启后保持。",
+  "i18n": {
+    "en": {
+      "name": "Drag to reorder conversations",
+      "description": "Drag a conversation in the sidebar to any position to change its order. Every group (project, pinned, standalone) remembers its own order across restarts.",
+      "safetyNotes": "The renderer module only reorders sidebar rows with CSS order and stores the resulting id list in the plugin data folder. It never reads message contents, never talks to the network and never moves or deletes sessions."
+    },
+    "zh-CN": {
+      "name": "对话拖拽排序",
+      "description": "在侧栏按住会话拖动到任意位置即可调整对话的上下顺序；每个分组（项目、固定、独立）分别记忆自己的顺序，重启后保持。",
+      "safetyNotes": "渲染端脚本只用 CSS order 调整侧栏行的显示顺序，并把 id 列表写到插件数据目录。不读取对话内容、不联网、不移动也不删除会话。"
+    }
+  },
+  "author": "lumihy",
+  "homepage": "https://github.com/LumiHy/pi-session-reorder",
+  "repository": "https://github.com/LumiHy/pi-session-reorder",
+  "categories": [
+    "productivity"
+  ],
+  "changelog": "1.0.0：首版。同分组内可拖动会话到任意位置（上/下/末尾），顺序按分组保存，重启后保持。",
+  "safetyNotes": "渲染端脚本只用 CSS order 调整侧栏行的显示顺序，并把 id 列表写到插件数据目录（%USERPROFILE%\\.pi-desktop\\plugins\\data\\io.github.lumihy.session-reorder\\order.json）。不读取对话内容、不联网、不移动也不删除会话。",
+  "main": "main.js",
+  "renderer": "renderer/reorder.js",
+  "rendererActions": [
+    "plugin.call"
+  ],
+  "rendererCallMethods": [
+    "order:get",
+    "order:set",
+    "order:reset"
+  ],
+  "permissions": [
+    "renderer.extension"
+  ],
+  "engines": {
+    "piDesktop": ">=0.9.0"
+  },
+  "activationEvents": [
+    "onStartup"
+  ],
+  "license": "MIT"
+}
