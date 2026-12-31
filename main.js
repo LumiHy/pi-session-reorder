@@ -1,6 +1,6 @@
 'use strict'
 /**
- * io.github.lumihy.session-reorder — PI-client 插件宿主入口。
+ * io.github.lumihy.session-reorder — PI-Desktop 插件宿主入口。
  *
  * 渲染端拖拽脚本（renderer/reorder.js）通过 plugin.call 调用这里，按分组保存
  * 用户拖动出来的会话顺序：
